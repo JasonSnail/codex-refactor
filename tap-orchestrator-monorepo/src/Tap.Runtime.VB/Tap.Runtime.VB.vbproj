@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>Tap.Runtime.VB</RootNamespace>
+    <OptionStrict>On</OptionStrict>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\\Tap.Shared\\Tap.Shared.csproj" />
+    <ProjectReference Include="..\\Tap.Workflow.Core\\Tap.Workflow.Core.csproj" />
+  </ItemGroup>
+</Project>

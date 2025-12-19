@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\\Tap.WorkflowCore.Engine\\Tap.WorkflowCore.Engine.csproj" />
+    <ProjectReference Include="..\\Tap.Nats.Integration\\Tap.Nats.Integration.csproj" />
+    <ProjectReference Include="..\\Tap.Shared\\Tap.Shared.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\\Tap.Shared\\Tap.Shared.csproj" />
+    <ProjectReference Include="..\\Tap.Legacy.VBSteps\\Tap.Legacy.VBSteps.vbproj" />
+    <ProjectReference Include="..\\Tap.Steps.CSharp\\Tap.Steps.CSharp.csproj" />
+  </ItemGroup>
+  <!-- TODO: Add Elsa packages (e.g., Elsa 3) when wiring real engine. -->
+</Project>

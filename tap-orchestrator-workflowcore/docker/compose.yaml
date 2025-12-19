@@ -1,0 +1,18 @@
+version: "3.9"
+services:
+  nats:
+    image: nats:2
+    command: ["-js"]
+    ports:
+      - "4222:4222"
+      - "8222:8222"
+    restart: unless-stopped
+  db:
+    image: postgres:15
+    environment:
+      POSTGRES_PASSWORD: workflow
+      POSTGRES_USER: workflow
+      POSTGRES_DB: workflow
+    ports:
+      - "5433:5432"
+    restart: unless-stopped
